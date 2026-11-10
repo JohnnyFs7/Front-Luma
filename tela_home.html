@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device=width, initial-scale=1.0">
+    <title>Pesquise</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Creepster&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="tela_home.css"
+</head>
+<body>
+<section>
+  <header>
+    <a href="/" class="logo">Luma</a>
+
+    <search class="busca">
+      <form action="/pesquisa" method="get">
+        <button type="button" class="busca__camera" aria-label="Pesquisar por imagem">
+          <i class="fa-solid fa-camera" aria-hidden="true"></i> 
+        </button>
+
+        <span class="busca__divisor" aria-hidden="true"></span>
+
+        <label for="campo-busca" class="sr-only">pesquisa</label>
+        <input type="search" id="campo-busca" name="q" placeholder="Pesquisa">
+
+        <button type="submit" class="busca__enviar" aria-label="Pesquisar">
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        </button>
+      </form>
+    </search>
+  </header>
+</section>
+</body>
+</html>
