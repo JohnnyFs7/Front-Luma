@@ -161,7 +161,7 @@ header {
 }
 
 .categorias__lista {
-  display: flex;
+  display: flex;  
   flex-wrap: nowrap;
   justify-content: space-evenly;
   align-items: flex-start;
