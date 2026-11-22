@@ -1,6 +1,6 @@
 body {
   margin: 0;
-  font-family: 'Inter', sans-serif;
+  font-family: "Inter", sans-serif;
 }
 
 search {
@@ -19,7 +19,7 @@ header {
 
 .logo {
   align-self: flex-start;
-  font-family: 'Creepster', cursive;
+  font-family: "Creepster", cursive;
   font-size: 36px;
   line-height: 1;
   letter-spacing: 2px;
@@ -83,7 +83,7 @@ header {
   flex: 1;
   min-width: 0;
   padding: 12px 20px;
-  font-family: 'Inter', sans-serif;
+  font-family: "Inter", sans-serif;
   font-size: 18px;
   font-weight: 600;
   color: #fff;
@@ -99,7 +99,7 @@ header {
   opacity: 1;
 }
 
-.busca input[type='search']::-webkit-search-cancel-button {
+.busca input[type="search"]::-webkit-search-cancel-button {
   -webkit-appearance: none;
   appearance: none;
   width: 16px;
@@ -174,12 +174,12 @@ header {
   cursor: pointer;
 }
 
-.categorias__check-visible + .categorias__toggle {
+.categorias__check:focus-visible + .categorias__toggle {
   outline: 3px solid #000;
 }
 
 .categorias__lista {
-  display: none;  
+  display: none;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -198,7 +198,7 @@ header {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: clamp(48px, 8vm, 80px);
+  width: clamp(48px, 8vw, 80px);
   aspect-ratio: 1;
   background-color: #d9d9d9;
   border: 3px solid #c9a4f5;
@@ -233,9 +233,9 @@ header {
 
   .categorias {
     position: relative;
-    padding: 16;
+    padding: 16px;
   }
-  
+
   .categorias__toggle {
     display: flex;
     align-items: center;
@@ -247,14 +247,14 @@ header {
     background-color: #f3f3f3;
     border: none;
     border-radius: 999px;
-    font-family: 'Inter' , sens-serif;
+    font-family: "Inter", sans-serif;
     font-size: 16px;
     font-weight: 600;
-    color: #0000 ;
+    color: #000;
     cursor: pointer;
   }
 
-  .categorias__lista{
+  .categorias__lista {
     display: none;
   }
 
