@@ -12,67 +12,16 @@
     />
     <link rel="stylesheet" href="fontawesome/css/all.min.css" />
     <link rel="stylesheet" href="css/tela_home.css" />
+    <script src="js/categorias.js" defer></script>
   </head>
   <body>
     <header>
       <a href="/" class="logo">Luma</a>
-
-      <search class="busca">
-        <form action="/pesquisa" method="get">
-          <button
-            type="button"
-            class="busca__camera"
-            aria-label="Pesquisar por imagem"
-          >
-            <i class="fa-solid fa-camera" aria-hidden="true"></i>
-          </button>
-
-          <span class="busca__divisor" aria-hidden="true"></span>
-
-          <label for="campo-busca" class="sr-only">Pesquisa</label>
-          <input
-            type="search"
-            id="campo-busca"
-            name="q"
-            placeholder="Pesquisa"
-            spellcheck="false"
-          />
-
-          <button type="submit" class="busca__enviar" aria-label="Pesquisar">
-            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
-          </button>
-        </form>
-      </search>
-
-      <section class="cupons" aria-label="Cupons de desconto">
-        <ul class="cupons__lista">
-          <li class="cupom">
-            <strong class="cupom__valor">R$430 off</strong>
-            <span class="cupom__minimo">em R$3.600</span>
-          </li>
-          <li class="cupom">
-            <strong class="cupom__valor">R$490 off</strong>
-            <span class="cupom__minimo">em R$4.100 +</span>
-          </li>
-          <li class="cupom">
-            <strong class="cupom__valor">R$305 off</strong>
-            <span class="cupom__minimo">em R$2.500</span>
-          </li>
-        </ul>
-      </section>
-    </header>
-    <main>
       <nav class="categorias" aria-label="Categorias de produtos">
-        <input
-          type="checkbox"
-          id="categorias-check"
-          class="categorias__check"
-        />
-
-        <label for="categorias-check" class="categorias__toggle">
+        <button type="button" class="categorias__toggle">
           <i class="fa-solid fa-bars" aria-hidden="true"></i>
-          <span>Todas as categorias</span>
-        </label>
+          <span>Categorias</span>
+        </button>
 
         <ul class="categorias__lista">
           <li>
@@ -130,6 +79,51 @@
           </li>
         </ul>
       </nav>
-    </main>
+
+      <search class="busca">
+        <form action="/pesquisa" method="get">
+          <button
+            type="button"
+            class="busca__camera"
+            aria-label="Pesquisar por imagem"
+          >
+            <i class="fa-solid fa-camera" aria-hidden="true"></i>
+          </button>
+
+          <span class="busca__divisor" aria-hidden="true"></span>
+
+          <label for="campo-busca" class="sr-only">Pesquisa</label>
+          <input
+            type="search"
+            id="campo-busca"
+            name="q"
+            placeholder="Pesquisa"
+            spellcheck="false"
+          />
+
+          <button type="submit" class="busca__enviar" aria-label="Pesquisar">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+          </button>
+        </form>
+      </search>
+
+      <section class="cupons" aria-label="Cupons de desconto">
+        <ul class="cupons__lista">
+          <li class="cupom">
+            <strong class="cupom__valor">R$430 off</strong>
+            <span class="cupom__minimo">em R$3.600</span>
+          </li>
+          <li class="cupom">
+            <strong class="cupom__valor">R$490 off</strong>
+            <span class="cupom__minimo">em R$4.100 +</span>
+          </li>
+          <li class="cupom">
+            <strong class="cupom__valor">R$305 off</strong>
+            <span class="cupom__minimo">em R$2.500</span>
+          </li>
+        </ul>
+      </section>
+    </header>
+    <main></main>
   </body>
 </html>
