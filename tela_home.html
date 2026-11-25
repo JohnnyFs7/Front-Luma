@@ -13,9 +13,16 @@
     <link rel="stylesheet" href="fontawesome/css/all.min.css" />
     <link rel="stylesheet" href="css/tela_home.css" />
     <script src="js/categorias.js" defer></script>
+    <script src="js/carrosel.js" defer></script>
   </head>
   <body>
     <header>
+      <div class="carrossel" aria-hidden="true">
+        <img src="img/fundo1.png" alt="" class="carrossel__slide ativo" />
+        <img src="imag/fundo2.png" alt="" class="carrossel__slide" />
+        <img src="img/fundo3.png" alt="" class="carrossel__slide" />
+      </div>
+
       <a href="/" class="logo">Luma</a>
       <nav class="categorias" aria-label="Categorias de produtos">
         <button type="button" class="categorias__toggle">
@@ -124,6 +131,5 @@
         </ul>
       </section>
     </header>
-    <main></main>
   </body>
 </html>
