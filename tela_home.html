@@ -17,15 +17,33 @@
   </head>
   <body>
     <header>
-      <div class="carrossel" aria-hidden="true">
-        <img src="img/fundo1.png" alt="" class="carrossel__slide ativo" />
-        <img src="imag/fundo2.png" alt="" class="carrossel__slide" />
-        <img src="img/fundo3.png" alt="" class="carrossel__slide" />
-      </div>
+      <section class="carrossel" aria-label="Destaques">
+        <div class="carrossel__faixa" id="carrossel-faixa">
+          <a href="/promocao/teclados" class="carrossel__deslizar">
+            <img
+              src="img/fundo1.png"
+              alt="Uma imagem com teclado gamer, mouse e placa de video"
+            />
+          </a>
+          <a href="/promocao/mouses" class="carrossel__deslizar">
+            <img
+              src="img/fundo2.png"
+              alt="Uma imagem com placa mae, placa de video e memoria ram"
+            />
+          </a>
+          <a href="/promocao/placa-de-video" class="carrossel__deslizar">
+            <img
+              src="img/fundo3.png"
+              alt="Uma imagem com teclado gamer, mouse e caixa de som"
+            />
+          </a>
+        </div>
+      </section>
 
       <a href="/" class="logo">Luma</a>
+
       <nav class="categorias" aria-label="Categorias de produtos">
-        <button type="button" class="categorias__toggle">
+        <button type="button" class="todas_categorias">
           <i class="fa-solid fa-bars" aria-hidden="true"></i>
           <span>Categorias</span>
         </button>
@@ -60,7 +78,7 @@
               <span class="categoria__icone"
                 ><i class="fa-solid fa-memory" aria-hidden="true"></i
               ></span>
-              <span class="categoria__nome">Memória Ram</span>
+              <span class="categoria__nome">Memória Ram e HDs</span>
             </a>
           </li>
           <li>
@@ -72,7 +90,7 @@
                 ><i class="fa-solid fa-gauge-high" aria-hidden="true"></i
               ></span>
               <span class="categoria__nome"
-                >Processadores / Placa de vídeo</span
+                >Processadores e Placa de vídeo</span
               >
             </a>
           </li>
