@@ -81,6 +81,16 @@ header {
   animation: flutuar 4s ease-in-out 0.9s infinite;
 }
 
+.loja {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
 @keyframes flutuar {
   0%,
   100% {
